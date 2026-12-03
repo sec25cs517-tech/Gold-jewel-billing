@@ -1,0 +1,10 @@
+# Python cache
+__pycache__/
+*.pyc
+
+# Old billing records
+bill_old1.csv
+bill_old2.csv
+
+# Local database
+gold.db
